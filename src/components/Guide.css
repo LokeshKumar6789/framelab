@@ -1,0 +1,68 @@
+.guide {
+  border: 1px solid #c2d4c1;
+  background: var(--paper);
+  border-radius: 14px;
+  margin: 0 0 20px;
+  overflow: hidden;
+}
+.guide summary {
+  cursor: pointer;
+  padding: 15px 18px;
+  font-weight: 700;
+  color: var(--green);
+  background: #e8efdc;
+}
+.guide summary span {
+  margin-left: 12px;
+  font-size: 14px;
+  font-weight: 400;
+}
+.guideBody {
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.guide form,
+.guideChoices {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.guide input {
+  flex: 1 1 170px;
+  padding: 12px;
+  border: 1px solid #acbcb0;
+  border-radius: 9px;
+  background: white;
+  color: var(--green);
+}
+.guideChoices button {
+  background: white;
+  color: var(--green);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.guideChoices button:is(:hover, [aria-pressed='true']) {
+  background: var(--green);
+  color: white;
+}
+.guideReply {
+  line-height: 1.65;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  border-left: 3px solid var(--orange);
+  padding-left: 14px;
+}
+.guide small {
+  line-height: 1.5;
+  color: #50655b;
+}
+@media (max-width: 520px) {
+  .guide summary span {
+    display: block;
+    margin: 4px 0 0 18px;
+  }
+}

@@ -1,3 +1,4 @@
+import Guide from './components/Guide.tsx';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { analyze, validateModel } from './engine/solver.ts';
@@ -414,6 +415,13 @@ export default function App() {
           )}
           {page === 'explore' && (
             <>
+              <Guide
+                model={model}
+                result={result}
+                error={error}
+                baseline={baseline?.result}
+                selected={member?.id}
+              />
               <div className="workspace-heading">
                 <div>
                   <span className="eyebrow">EXPERIMENT 01</span>
